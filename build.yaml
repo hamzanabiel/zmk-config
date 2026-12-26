@@ -22,7 +22,15 @@ include:
   - board: nice_nano_v2
     shield: cradio_left
     snippet: studio-rpc-usb-uart
-    cmake-args: -DCONFIG_ZMK_STUDIO=y
+    # 2M PHY off and higher radio power: the link to an Intel adapter kept timing out
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_BT_CTLR_PHY_2M=n -DCONFIG_BT_CTLR_TX_PWR_PLUS_8=y
+    artifact-name: cradio_left_1m_phy
+  # Backup: same as above, plus the internal oscillator in case the crystal is faulty
+  - board: nice_nano_v2
+    shield: cradio_left
+    snippet: studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_BT_CTLR_PHY_2M=n -DCONFIG_BT_CTLR_TX_PWR_PLUS_8=y -DCONFIG_CLOCK_CONTROL_NRF_K32SRC_RC=y
+    artifact-name: cradio_left_1m_phy_rc_osc
   - board: nice_nano_v2
     shield: cradio_right
   - board: nice_nano_v2
