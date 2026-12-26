@@ -1,0 +1,6 @@
+# On by default for the central (left) half only.
+config ZMK_LOWEST_BATTERY
+    bool "Report the lowest battery level of both split halves to the host"
+    default y
+    depends on ZMK_SPLIT_BLE && ZMK_SPLIT_ROLE_CENTRAL && ZMK_BATTERY_REPORTING
+    select ZMK_SPLIT_BLE_CENTRAL_BATTERY_LEVEL_FETCHING
