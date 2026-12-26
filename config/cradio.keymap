@@ -115,9 +115,9 @@
         nav {   // layer 2
             display-name = "Nav";
             bindings = <
-            &kp C_VOL_DN            &kp C_VOL_UP            &kp C_MUTE              &kp C_PREV              &kp C_NEXT                  &kp HOME                &kp PG_DN               &kp PG_UP               &kp END                 &kp INS
-            &kp LGUI                &kp LALT                &kp LCTRL               &kp LSHFT               &kp C_PP                    &kp LEFT                &kp DOWN                &kp UP                  &kp RIGHT               &kp DEL
-            &kp LC(Z)               &kp LC(X)               &kp LC(C)               &kp LC(V)               &kp LC(LS(Z))               &kp LC(LEFT)            &kp LC(RIGHT)           &kp TAB                 &kp LS(TAB)             &tog 2
+            &kp C_VOL_DN            &kp C_VOL_UP            &kp C_MUTE              &kp C_PREV              &kp C_NEXT                  &kp PG_UP               &kp HOME                &kp UP                  &kp END                 &kp INS
+            &kp LGUI                &kp LALT                &kp LCTRL               &kp LSHFT               &kp C_PP                    &kp PG_DN               &kp LEFT                &kp DOWN                &kp RIGHT               &kp TAB
+            &kp LC(Z)               &kp LC(X)               &kp LC(C)               &kp LC(V)               &kp LC(LS(Z))               &kp DEL                 &kp LC(LEFT)            &kp LS(TAB)             &kp LC(RIGHT)           &tog 2
                                                                                     &trans                  &trans                  &trans                  &trans
             >;
         };
